@@ -1,0 +1,129 @@
+.contact-wrapper {/*contact*/
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #15283b;
+  border-radius: 1rem;
+  width: 90%; /* Changed from fixed width to percentage */
+  max-width: 1261px; /* Maximum size matches original */
+  min-height: 353px; /* Changed from fixed height */
+  height: auto; /* Allows container to grow with content */
+  margin: auto;
+  color: white;
+  box-sizing: border-box;
+}
+
+.contact-container {
+  flex: 1 1 320px;
+  min-width: 300px; /* Prevents items from getting too narrow */
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-label {
+  font-weight: bold;
+  font-size: clamp(0.9rem, 1.5vw, 1rem); /* Responsive font size */
+  margin-bottom: 0.3rem;
+}
+
+.contact-info a {
+  font-size: clamp(0.85rem, 1.3vw, 0.9rem); /* Responsive font size */
+  color: white;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1.5rem;
+  font-size: clamp(1.25rem, 2vw, 1.5rem); /* Responsive icons */
+  margin-top: 1rem;
+}
+
+.social-icons a {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #d1d5db;
+}
+
+.contact-image {
+  flex-shrink: 0;
+  width: 60%; /* Percentage-based instead of fixed */
+  max-width: 760px; /* Matches original max size */
+  height: auto; /* Flexible height */
+  min-height: 237px; /* Minimum matches original */
+  aspect-ratio: 760/237; /* Maintains original proportion */
+  border-radius: 1.875rem 0.75rem 0.75rem 1.875rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+/* Enhanced breakpoints */
+@media (max-width: 1024px) {
+  .contact-wrapper {
+    gap: 1.5rem;
+    padding: 1.75rem;
+  }
+  
+  .contact-image {
+    width: 55%;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-wrapper {
+    flex-direction: column;
+    padding: 1.5rem;
+    width: 95%; /* Slightly more padding on smaller screens */
+  }
+
+  .contact-image {
+    width: 100%;
+    height: 200px; /* Slightly taller than original mobile spec */
+    border-radius: 0.75rem; /* Simplified for mobile */
+    order: -1; /* Optional: move image to top on mobile */
+  }
+
+  .social-icons {
+    justify-content: center; /* Better mobile alignment */
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-wrapper {
+    padding: 1.25rem;
+    border-radius: 0.75rem;
+  }
+  
+  .contact-image {
+    min-height: 180px;
+    border-radius: 0.5rem;
+  }
+  
+  .social-icons {
+    gap: 1rem;
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Quando&display=swap');
+
+.calendar-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px 40px;
+  display: flex;
+  gap: 64px;
+  width: 646px;       /* Fixed width */
+  height: 308px;      /* Fixed height */
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.month {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.month-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  font-size: 15px;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.month-header button {
+  background: none;
+  border: none;
+  color: #0f172a;
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+}
+
+.month-header button:focus {
+  outline: 2px solid #1e40af;
+  outline-offset: 2px;
+}
+
+.month-header button svg {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0;
+  font-weight: 700;
+  font-size: 10px;
+  color: #475569;
+  margin-bottom: 8px;
+  user-select: none;
+}
+
+.weekdays div {
+  text-align: center;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px 0;
+  font-weight: 400;
+  font-size: 15px;
+  color: #0f172a;
+}
+
+.days div {
+  text-align: center;
+  line-height: 1.5;
+  min-height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.days div.empty {
+  pointer-events: none;
+}
+
+.days div.selected {
+  background-color: #1e40af;
+  color: white;
+  border-radius: 9999px;
+  width: 24px;
+  height: 24px;
+  font-weight: 700;
+  margin: 0 auto;
+}
+
+/* Responsive layout for small screens */
+@media (max-width: 640px) {
+  .calendar-container {
+    flex-direction: column;
+    gap: 32px;
+    padding: 24px;
+    width: 100%;       /* Reset width */
+    height: auto;      /* Let height adjust */
+  }
+}
+
+/* Position the calendar beside the booking box */
+.booking-box {
+  position: relative;
+  z-index: 2;
+}
+
+#calendar-wrapper.floating-calendar {
+  position: absolute;
+  top: 100%; /* Show just below the booking box */
+  margin-left: 12%;
+  z-index: 10;
+  margin-top: -100px;
+  display: none;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  float: left;
+}
+
+.days div.selected-day {
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background-color: #0a2540;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.selected-day {
+  background-color: #007bff;
+  color: white;
+  border-radius: 50%;
+}
+
+.range-day {
+  background-color: #b3d7ff;
+  color: black;
+}
+
+
+.disabled-date {
+    color: #bbb;
+    pointer-events: none;
+    cursor: not-allowed;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}

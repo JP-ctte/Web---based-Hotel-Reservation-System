@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Quando&display=swap");
+
+.container {
+  position: relative;
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px 24px 20px 24px;
+  width: 224px; /* 14rem */
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+  box-sizing: border-box;
+}
+
+/* Arrow on top center */
+.container::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 10px solid #fff;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+button1 {
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 9999px;
+  width: 28px;
+  height: 28px;
+  font-size: 16px;
+  line-height: 1;
+  color: white;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+button:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.btn-minus {
+  background-color: #6b7a8a;
+}
+
+.btn-minus:hover {
+  background-color: #556270;
+}
+
+.btn-plus {
+  background-color: #0a1e38;
+}
+
+.btn-plus:hover {
+  background-color: #061426;
+}
+
+.count {
+  font-weight: 600;
+  font-size: 14px;
+  color: #0a1e38;
+  width: 16px;
+  text-align: center;
+  user-select: none;
+}
+
+.update-btn {
+  background-color: #0a1e38;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 9999px;
+  width: 100%;
+  padding: 8px 0;
+  cursor: pointer;
+  border: none;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.update-btn:hover {
+  background-color: #061426;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .container {
+    width: 90vw;
+    padding: 20px 20px 16px 20px;
+  }
+  .row {
+    margin-bottom: 12px;
+  }
+  button {
+    width: 24px;
+    height: 24px;
+    font-size: 14px;
+  }
+  .count {
+    font-size: 13px;
+    width: 14px;
+  }
+  .label {
+    font-size: 13px;
+  }
+  .update-btn {
+    font-size: 13px;
+    padding: 7px 0;
+  }
+}
+
+.floating-box-content {
+  z-index: 100;
+  position: absolute;
+  top: calc(100% + 8px); /* slightly below the guest trigger */
+  left: 0;
+  width: 100%;
+  max-width: 300px;
+}

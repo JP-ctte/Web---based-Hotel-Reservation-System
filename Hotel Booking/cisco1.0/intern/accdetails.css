@@ -1,0 +1,133 @@
+/* Modal Background */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+/* Modal Box */
+.modal-content {
+  display: flex;
+  background: #fff;
+  width: 969px;
+  height: 697px;
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #0d2847;
+  color: #ffffff;
+  padding: 20px;
+  width: 220px;
+}
+.sidebar h3 {
+  margin: 0;
+}
+.manage-close-btn {
+  font-size: 24px;
+  cursor: pointer;
+  color: #888;
+  transition: color 0.2s;
+}
+
+.manage-close-btn:hover {
+  color: #333;
+}
+.sidebar .subtitle {
+  font-size: 12px;
+  color: #ffffff;
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+.sidebar-btn {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  background: transparent;
+  color: white;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.sidebar-btn.active {
+  background: #1a3b6d;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.profile-section {
+  padding-top: 20px;
+}
+.prof {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+}
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.account-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.profile-update-btn {
+  background: #eee;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+
+
+
+/*security*/
+
+.form-group {
+  margin-bottom: 15px;
+}
+.form-group label {
+  display: block;
+  font-weight: bold;
+}
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+.save-btn {
+  background: #0d2847;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.section-content {
+  padding-top: 20px;
+}

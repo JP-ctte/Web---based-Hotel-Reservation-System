@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Quando&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'PT Sans', sans-serif;
+  background: #f3f4f6;
+  padding: 20px;
+}
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #1a1a1a;
+  margin-left: 8%;
+}
+
+.tabs {
+  display: flex;
+  font-size: 20px;
+  gap: 20px;
+  border-bottom: 2px solid #ccc;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  margin-left: 8%;
+}
+
+.tab {
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #333;
+}
+
+.tab.active {
+  border-bottom: 3px solid #0a2540;
+  color: #0a2540;
+}
+
+.room-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.room-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.room-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 377px;
+  height: auto;
+}
+
+.room-card img {
+  width: 377px;
+  height: 226px;
+  object-fit: cover;
+  display: block;
+}
+
+.room-info {
+  padding: 15px;
+}
+
+.room-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.room-title {
+  font-weight: bold;
+  font-size: 20px;
+  color: #1a1a1a;
+}
+
+.rating {
+  color: #f4c150;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.room-desc {
+  color: #666;
+  font-size: 15px;
+  margin: 10px 0;
+}
+
+.room-bottom {
+  margin-top: 10px;
+}
+
+.book-btn {
+  background-color: #0a2540;
+  color: #ffffffe3;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 15%;
+}
+
+.book-btn:hover {
+  background-color: #143a60;
+}
+
+.room-price {
+  font-weight: bold;
+  color: #0a2540;
+  font-size: 15px;
+  margin-top: 15%;
+}
+
+/* Responsive adjustments that maintain layout */
+@media screen and (max-width: 1200px) {
+  .room-grid {
+    justify-content: flex-start;
+    padding-left: 8%;
+    padding-right: 8%;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .room-card {
+    width: calc(50% - 15px);
+  }
+  
+  .room-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 377/226;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  h2 {
+    font-size: 2rem;
+    margin-left: 5%;
+  }
+  
+  .tabs {
+    margin-left: 5%;
+    font-size: 18px;
+  }
+  
+  .room-grid {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+  
+  .room-card {
+    width: 100%;
+    max-width: 377px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  h2 {
+    font-size: 1.8rem;
+  }
+  
+  .tabs {
+    font-size: 16px;
+    gap: 10px;
+  }
+  
+  .room-title {
+    font-size: 18px;
+  }
+  
+  .book-btn {
+    font-size: 18px;
+    padding: 6px 12px;
+  }
+}
+
+
+
+

@@ -1,0 +1,180 @@
+.Add {
+  width: 76%;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 40px 48px;
+  display: flex;
+  margin: 40px auto;
+  gap: 70px;
+  flex-wrap: wrap;
+  margin-left: 18%;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+.image-box {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 112px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 160px;
+  height: 160px;
+}
+
+.image-box img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.btn-select {
+  background-color: #15283b;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 64px;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(21, 40, 59, 0.4);
+  transition: box-shadow 0.3s ease;
+}
+
+.btn-select:hover {
+  box-shadow: 0 8px 16px rgba(21, 40, 59, 0.6);
+}
+
+form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 280px;
+}
+
+.row {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 330px;
+  position: relative;
+}
+
+label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #15283b;
+}
+
+input[type="text"],
+select,
+textarea {
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  border: none;
+  outline: none;
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #15283b;
+  background: #fff;
+  transition: box-shadow 0.3s ease, border 0.3s ease;
+  font-family: "Inter", sans-serif;
+}
+
+input[type="text"]::placeholder,
+textarea::placeholder {
+  color: #9ca3af;
+}
+
+input[type="text"]:focus,
+select:focus,
+textarea:focus {
+  box-shadow: 0 0 0 2px #15283b;
+}
+
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3csvg fill='%2315283B' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M7 10l5 5 5-5z'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px 16px;
+  cursor: pointer;
+}
+
+textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+.btn-add {
+  background-color: #15283b;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 12px;
+  padding: 16px 0;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(21, 40, 59, 0.4);
+  transition: box-shadow 0.3s ease;
+  width: 100%;
+}
+
+.btn-add:hover {
+  box-shadow: 0 8px 16px rgba(21, 40, 59, 0.6);
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 32px 24px;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .field {
+    min-width: 100%;
+  }
+  .left {
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+  }
+  .image-box {
+    width: 120px;
+    height: 120px;
+    padding: 16px;
+  }
+  .image-box img {
+    width: 120px;
+    height: 120px;
+  }
+  .btn-select {
+    padding: 16px 32px;
+    font-size: 12px;
+  }
+}
